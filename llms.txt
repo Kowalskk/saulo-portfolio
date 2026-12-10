@@ -1,0 +1,27 @@
+# Saulo Torrado
+
+> Trading product builder and on-chain intelligence specialist based in Dubai, UAE (GMT+4). Builds and runs trading products for on-chain markets, with a focus on Hyperliquid, Polymarket and launchpad trading. Before crypto, 13 years running business development and a P&L at a manufacturing company. Open to product and on-chain intelligence roles.
+
+Saulo is a builder, not a software engineer by training. He ships with AI-assisted development (Claude Code, Cursor) and builds the tools he needs as an active trader. His main project is Ktrade, a multichain web trading terminal he took from idea to live trading on his own. He also runs his own on-chain intelligence stack (fund tracing across bridges, intents and mixers, coordinated-wallet detection, contract fingerprinting) and is heavily into automated trading and AI agents.
+
+Contact: saulotorrado@gmail.com · Telegram @kowalski659 · X @K0walskixd · Based in Dubai, UAE visa active.
+
+## Profile
+
+- [Portfolio](https://saulo-build.vercel.app): projects, background and contact
+- [Full profile for AI readers](https://saulo-build.vercel.app/llms-full.txt): complete CV content in plain text
+- [CV (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV.pdf): designed version
+- [CV for ATS (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV_ATS.pdf): single-column version
+- [GitHub](https://github.com/Kowalskk): profile and public repositories
+
+## Live work
+
+- [Ktrade](https://github.com/Kowalskk/ktrade-showcase): multichain web trading terminal with market discovery, signals, wallet tracking and one-tap execution. Every order is simulated on-chain before it is sent. Code is private; guest access on request.
+- [Markets Portfolio](https://portfolio.ktradeapp.xyz): live, read-only demo. One portfolio per entity across HyperCore, HyperEVM and Elysium, with a feed of how tracked entities are positioned.
+- [OpenInterest](https://openinterest.vercel.app/markets): open interest, funding and turnover across perp DEXs, including HIP-3 markets.
+- [KNTQ Dashboard](https://saulo-build.vercel.app/kntq): token buybacks, burns and supply from on-chain data.
+
+## Optional
+
+- [Solarized](https://github.com/Kowalskk/Solarized): Solana fund-flow tracing and wallet analysis
+- [Prophet Strategies](https://github.com/Kowalskk/prophet_strategies): Polymarket strategy engine with backtesting
