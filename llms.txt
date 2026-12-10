@@ -10,8 +10,7 @@ Contact: saulotorrado@gmail.com · Telegram @kowalski659 · X @K0walskixd · Bas
 
 - [Portfolio](https://saulo-build.vercel.app): projects, background and contact
 - [Full profile for AI readers](https://saulo-build.vercel.app/llms-full.txt): complete CV content in plain text
-- [CV (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV.pdf): designed version
-- [CV for ATS (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV_ATS.pdf): single-column version
+- [CV (PDF)](https://saulo-build.vercel.app/assets/Saulo_Torrado_CV.pdf)
 - [GitHub](https://github.com/Kowalskk): profile and public repositories
 
 ## Live work
