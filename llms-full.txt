@@ -1,0 +1,57 @@
+# Saulo Torrado — full profile
+
+> Trading Product Builder · On-Chain Intelligence. Dubai, UAE (GMT+4). Open to product and on-chain intelligence roles.
+
+Contact: saulotorrado@gmail.com · github.com/Kowalskk · saulo-build.vercel.app · Telegram @kowalski659 · X @K0walskixd
+
+## Summary
+
+I build and run trading products for on-chain markets, deep in Hyperliquid, Polymarket and launchpad trading. My main project is Ktrade, a multichain web trading terminal I took from idea to live trading on my own: market discovery, signals, wallet tracking and one-tap execution. Alongside it I built an on-chain intelligence stack for fund tracing across bridges and intents and coordinated-wallet detection. I'm also heavily into automated trading and AI agents. Before crypto, 13 years running business development and a P&L.
+
+I'm a builder, not a software engineer by training. I build with AI-assisted tools (Claude Code, Cursor) and ship what I need as a trader.
+
+## Experience
+
+### Ktrade — Product Owner (Sep 2026 — Present)
+Multichain web trading terminal, live.
+- Full product: market discovery, token pages with charts and trades, portfolio, entity view and a live alert feed
+- Multichain: one web app with its own engine per chain; live trading on Elysium, new chains in testnet and pre-launch monitoring
+- Order safety: quote, on-chain simulation of every order, spending caps, kill switch and a closed list of venues
+- Trader tools: bundle detection with a wallet graph per token, an X tracker and a live wallet tracker
+- Execution speed: measured each step of the order path and switched routes to make trading faster
+- Origin: grew out of months of separate tools that share one hub for data and wallet labels
+
+### On-Chain Trader & Builder — Independent (2023 — Present)
+- Trading: daily across launchpads, Hyperliquid perps and Polymarket; knows where terminals like GMGN and Based slow a trader down
+- On-chain intelligence: fund tracing across bridges, intents and mixers, coordinated-wallet detection and contract fingerprinting, with case reports that separate proof from inference
+- Markets Portfolio: one live portfolio per entity across HyperCore, HyperEVM and Elysium, plus a feed of how tracked entities are positioned (public read-only demo at portfolio.ktradeapp.xyz)
+- Data products: OpenInterest (open interest, funding and turnover across perp DEXs), Funding Radar (funding and order book cost across perp exchanges) and a KNTQ buyback and burn dashboard
+- 24/7 watchers on his own server: new chains, price gaps on bridged tokens, prediction markets already decided but not priced, listings and X accounts
+
+### Co-Owner & Business Development Director — Grupo Vevey Vidrio (2010 — 2023)
+Glass manufacturing, Galicia, Spain. 13 years.
+- Ownership: started as an intern and became co-owner, responsible for the P&L, pricing and production planning
+- B2B accounts: won and managed Inditex (Zara), Adolfo Domínguez, Mercadona and Ikea, negotiating price, terms and lead times
+
+## Skills
+
+- Product and data: intuitive UX/UI, clear data presentation, dashboards, trading flows, risk controls, order simulation
+- On-chain intelligence: fund tracing, bridges and intents, wallet clustering, contract fingerprinting, address labeling, evidence-based reports
+- Building: automated trading, AI agents, TypeScript, Python, Next.js, SQL, Docker, AI-assisted development
+- Platforms: GMGN, Based, Hyperliquid, Polymarket, Dune, Arkham, Nansen, Cielo, block explorers
+- Personal: crypto native, end-to-end ownership, evidence-driven, negotiation and B2B sales, learns fast and goes deep
+
+## Education and languages
+
+- High school diploma, Colegio Peleteiro, Santiago de Compostela. Self-taught in on-chain markets and product building
+- Spanish and Galician (native), English (professional)
+- Based in Dubai, UAE visa active
+
+## Links
+
+- Portfolio: https://saulo-build.vercel.app
+- Ktrade showcase: https://github.com/Kowalskk/ktrade-showcase (code private, guest access on request)
+- Markets Portfolio (live, read-only): https://portfolio.ktradeapp.xyz
+- OpenInterest: https://openinterest.vercel.app/markets
+- KNTQ Dashboard: https://saulo-build.vercel.app/kntq
+- GitHub: https://github.com/Kowalskk
