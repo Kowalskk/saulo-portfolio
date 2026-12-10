@@ -1771,8 +1771,8 @@
     <div class="hero-tagline">Trading Product Builder · On-Chain Intelligence</div>
     <p class="hero-desc">
       I build and run <span class="hl">trading products</span> for on-chain markets, deep in <span class="hl">Hyperliquid</span>, <span class="hl">Polymarket</span> and launchpad trading.
-      My main project is <span class="hl">Ktrade</span>, a web trading terminal I took from idea to live trading on my own: market discovery, signals, wallet tracking and one-tap execution.
-      I also do <span class="hl">on-chain intelligence</span>, tracing funds and wallets.
+      My main project is <span class="hl">Ktrade</span>, a multichain web trading terminal I took from idea to live trading on my own: market discovery, signals, wallet tracking and one-tap execution.
+      Alongside it I run my own <span class="hl">on-chain intelligence</span> stack: fund tracing across bridges and intents, coordinated-wallet detection and a label base of about 26,000 addresses.
       Before crypto, <strong>13 years running business development and a P&amp;L</strong>.
     </p>
 
@@ -1828,8 +1828,8 @@
         <span class="label">Tools Shipped</span>
       </div>
       <div class="stat-chip">
-        <span class="val">1000+</span>
-        <span class="label">Curated Wallets</span>
+        <span class="val">26K+</span>
+        <span class="label">Labeled Addresses</span>
       </div>
     </div>
   </section>
@@ -1854,7 +1854,7 @@
                 <span class="project-status status-deployed">Live · Real trading</span>
                 <h3>Ktrade <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
                 <div class="project-type">Multichain Web Trading Terminal</div>
-                <p class="project-desc">Ktrade started as a tool to act on an edge built over time: seeing new chains, wallets and launches early. It grew out of separate tools developed over months, all sharing one hub for data and wallet labels. The terminal has market discovery, token pages with charts and trades, a portfolio and a live alert feed fed by watchers on websites, exchange listings, X accounts and contract changes. Custom tools include bundle detection with a wallet graph per token, an X tracker and a live wallet tracker. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of venues. Guest demo on request.</p>
+                <p class="project-desc">Ktrade started as a tool to act on an edge built over time: seeing new chains, wallets and launches early. It grew out of separate tools developed over months, all sharing one hub for data and wallet labels. The terminal has market discovery, token pages with charts and trades, a portfolio and a live alert feed fed by watchers on websites, exchange listings, X accounts and contract changes. Custom tools include bundle detection with a wallet graph per token, an X tracker, a live wallet tracker and an entity view that groups wallets by owner. One web app covers many chains, with a chain selector and its own engine per chain: live trading on Elysium, new chains in testnet and pre-launch monitoring. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of venues. Guest demo on request.</p>
                 <div class="project-tech">
                   <span class="tag">Product</span><span class="tag">Trading flows</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Bundle graph</span><span class="tag">X tracker</span>
                 </div>
@@ -1875,7 +1875,7 @@
                 <span class="project-status status-deployed">Live</span>
                 <h3>OpenInterest <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
                 <div class="project-type">HIP-3 &amp; Perp DEX Aggregator &#183; Multi-Asset Class</div>
-                <p class="project-desc">Cross-protocol dashboard tracking 530+ markets across crypto, equities, commodities, forex, and indices. Aggregates open interest, funding rates, TWAPs, and whale flow across HIP-3 builders (Hyperliquid, tradeXYZ, Aster, Lighter, Pacifica, Felix, Paragon, and more) plus prediction markets. Built on Next.js 16 with Upstash Redis snapshot caching and a daily cron pipeline.</p>
+                <p class="project-desc">Cross-protocol dashboard tracking 1,280+ markets on 9 perp DEXs across crypto, equities, commodities, forex, and indices. Aggregates open interest, funding rates, turnover (volume / OI), TWAPs, and whale flow across HIP-3 builders (Hyperliquid, tradeXYZ, Aster, Lighter, Pacifica, Felix, Paragon, and more) plus prediction markets. Built on Next.js 16 with Upstash Redis snapshot caching and a daily cron pipeline.</p>
                 <div class="project-tech">
                   <span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">HIP-3</span><span class="tag">Upstash Redis</span><span class="tag">Tailwind v4</span>
                 </div>
@@ -1909,9 +1909,9 @@
               <span class="project-status status-deployed">Live</span>
               <h3>On-Chain Intelligence</h3>
               <div class="project-type">Fund Tracing and Wallet Attribution</div>
-              <p class="project-desc">Tools that trace exchange deposits to the fresh wallets receiving the payout and group coordinated wallets by funder and timing. Each attribution gets a score from 0 to 100, and the output is a case report that separates proof from inference.</p>
+              <p class="project-desc">Traces funds through exchanges, bridges and intents (deBridge, NEAR Intents, FixedFloat) and mixers, and groups coordinated wallets by funder and timing. Code fingerprints sorted 3,500 bot contracts into about 2,000 families, and every finding feeds a shared base of about 26,000 labeled addresses. The output is a case report that separates proof from inference.</p>
               <div class="project-tech">
-                <span class="tag">Tracing</span><span class="tag">Wallet labels</span><span class="tag">Case reports</span><span class="tag">Multi-Chain</span>
+                <span class="tag">Tracing</span><span class="tag">Bridges &amp; intents</span><span class="tag">Wallet labels</span><span class="tag">Case reports</span>
               </div>
             </div>
             <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
@@ -1932,65 +1932,58 @@
           </div>
         </div>
 
-        <!-- NEW HALF ROW 0: FreshTrace + OnchainDeck -->
+        <!-- HALF ROW: Entity Portfolio + Cross-Chain Watcher (dic-2026) -->
         <div class="card-half">
-          <a href="https://github.com/Kowalskk" target="_blank" class="glass project-card project-card-link glass-green reveal" style="text-decoration:none;color:inherit;">
+          <div class="glass project-card glass-green reveal">
             <div class="project-meta">
-              <span class="project-status" style="background:rgba(180,140,220,.4);color:#d9c2f0;">&#128274; Built &#183; Private</span>
-              <h3>FreshTrace</h3>
-              <div class="project-type">Multi-Chain Freshie Detection Pipeline</div>
-              <p class="project-desc">Pipeline that detected newly-funded EVM wallets on Ethereum and BSC, with seven detectors: freshie, funder classification, swap scan, deploy, launch, pre-approval and ATH tracking. It fed two alert products.</p>
+              <span class="project-status status-prototype">Prototype</span>
+              <h3>Entity Portfolio</h3>
+              <div class="project-type">Unified Portfolio by Entity</div>
+              <p class="project-desc">Groups wallets by owner across HyperCore, HyperEVM and Elysium in one view: perp positions, balances by asset and network, performance, trades, open orders and TWAPs, with an X panel alongside. Built as a product concept, read-only.</p>
               <div class="project-tech">
-                <span class="tag">TypeScript</span><span class="tag">Postgres</span><span class="tag">Alchemy WSS</span><span class="tag">Multi-Chain</span>
+                <span class="tag">Product</span><span class="tag">Hyperliquid</span><span class="tag">Node.js</span><span class="tag">WebSocket</span>
               </div>
             </div>
             <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
       <div class="term-bar">
         <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">freshtrace &#8212; live pipeline</span>
+        <span class="term-title">entity portfolio &#8212; concept</span>
       </div>
-      <span class="term-line t-dim">$ pm2 status freshtrace</span>
-      <span class="term-line t-green">&#10003; BlockPoller · ETH 2.5s · BSC 3s</span>
-      <span class="term-line t-green">&#10003; 7 detectors active</span>
+      <span class="term-line t-white"><b>Entity · 6 wallets · 3 networks</b></span>
       <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line t-white"><b>Freshie · block 21,847,392</b></span>
-      <span class="term-line">  Wallet: <span class="t-cyan">0x9aF2...3eC1</span></span>
-      <span class="term-line">  Funder: <span class="t-yellow">Binance hot wallet</span></span>
-      <span class="term-line">  Amount: <span class="t-green">0.50 ETH</span></span>
-      <span class="term-line t-red">&#9888; Cluster: 4 wallets, same funder, 12m</span>
+      <span class="term-line">  Perp positions  <span class="t-cyan">HyperCore</span></span>
+      <span class="term-line">  Balances        <span class="t-cyan">HyperEVM · Elysium</span></span>
+      <span class="term-line">  Live feed       <span class="t-yellow">trades · orders · TWAPs</span></span>
+      <span class="term-line t-green">&#10003; One view per owner, not per wallet</span>
       <span class="term-cursor"></span>
     </div></div>
-          </a>
+          </div>
         </div>
         <div class="card-half">
-          <a href="https://github.com/Kowalskk" target="_blank" class="glass project-card project-card-link glass-purple reveal" style="text-decoration:none;color:inherit;">
+          <div class="glass project-card glass-purple reveal">
             <div class="project-meta">
-              <span class="project-status" style="background:rgba(180,140,220,.4);color:#d9c2f0;">&#128274; Built &#183; Private</span>
-              <h3>OnchainDeck</h3>
-              <div class="project-type">Multi-Chain Wallet Tracker + Perp Signals + Bundle Feed</div>
-              <p class="project-desc">Three-module on-chain terminal. Real-time wallet tracking (ETH/BSC/Base/SOL) with custom Uniswap V2/V3/V4 and Aerodrome decoders. LLM-powered perp signal parser into dry-run positions. Filtered bundle feed.</p>
+              <span class="project-status status-deployed">Live 24/7</span>
+              <h3>Cross-Chain Watcher</h3>
+              <div class="project-type">Price Gaps on Bridged Tokens</div>
+              <p class="project-desc">Flags when a bridged token trades in a pool on the destination chain far from its origin price. Reads bridges by their contract events (LayerZero, Hyperlane, Wormhole). On the first real case it fired 32 minutes before the reference wallet moved. Alerts only, no trading.</p>
               <div class="project-tech">
-                <span class="tag">Node.js</span><span class="tag">Alchemy · Helius WSS</span><span class="tag">Groq LLM</span><span class="tag">GeckoTerminal</span>
+                <span class="tag">Python</span><span class="tag">Bridges</span><span class="tag">Multi-Chain</span><span class="tag">24/7</span>
               </div>
             </div>
             <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
       <div class="term-bar">
         <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">onchaindeck &#8212; live feed</span>
+        <span class="term-title">cross-chain watcher &#8212; replay</span>
       </div>
-      <span class="term-line t-dim">$ node server.js</span>
-      <span class="term-line t-green">&#10003; 47 wallets tracked · 4 chains</span>
+      <span class="term-line t-white"><b>Bridged token · origin vs pool</b></span>
       <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line t-white"><b>14:18 · BUY detected</b></span>
-      <span class="term-line">  Wallet: <span class="t-cyan">cupseyy.sol</span></span>
-      <span class="term-line">  Token:  <span class="t-yellow">PUMP</span>  <span class="t-green">+847 SOL</span></span>
-      <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line t-white"><b>Perp signal parsed</b></span>
-      <span class="term-line">  HYPE  <span class="t-green">LONG 5x</span>  TP: 38.2</span>
-      <span class="term-line t-yellow">&#8594; sim position opened (dry-run)</span>
+      <span class="term-line">  Origin price   <span class="t-cyan">Hyperliquid spot</span></span>
+      <span class="term-line">  Child pool     <span class="t-cyan">Elysium</span></span>
+      <span class="term-line t-red">&#9888; Gap above threshold</span>
+      <span class="term-line t-green">&#10003; Alert 32 min before reference wallet</span>
       <span class="term-cursor"></span>
     </div></div>
-          </a>
+          </div>
         </div>
 
         <!-- SECOND FEATURED: ProphetLabs -->
@@ -2072,10 +2065,10 @@
         <div class="card-quarter">
           <a href="https://github.com/Kowalskk/funding-radar" target="_blank" class="glass project-card project-card-link glass-blue reveal" style="text-decoration:none;color:inherit;">
             <div class="project-meta">
-              <span class="project-status status-prototype">In development</span>
+              <span class="project-status status-deployed">Monitor live</span>
               <h3>Funding Radar</h3>
               <div class="project-type">Funding Monitor and Hedged Farming</div>
-              <p class="project-desc">Funding monitor across 12 perp exchanges, plus an executor for hedged airdrop farming.</p>
+              <p class="project-desc">Funding and order book cost across 12 perp exchanges, for hedged airdrop farming. The monitor runs 24/7; the executor is in design.</p>
               <div class="project-tech">
                 <span class="tag">FastAPI</span><span class="tag">Hyperliquid</span><span class="tag">Redis</span>
               </div>
@@ -2174,9 +2167,9 @@
             <span class="about-header-muted">I'M CURRENTLY...</span>
             <ul class="about-bullet-list">
               <li>running and extending Ktrade, a multichain trading terminal: market discovery, wallet tracking and live execution</li>
-              <li>deep in on-chain: cabal detection, smart money tracking, bundle analysis across EVM and Solana</li>
+              <li>deep in on-chain intelligence: tracing funds across bridges and intents, cabal detection and bundle analysis across EVM and Solana</li>
               <li>building automated trading infrastructure and algorithmic execution as a power user</li>
-              <li>looking for a product role on a trading team</li>
+              <li>looking for a product or on-chain intelligence role on a trading team</li>
             </ul>
           </div>
 
@@ -2234,7 +2227,7 @@
             <div class="tl-year">2026</div>
             <div class="tl-body">
               <h4>Ktrade</h4>
-              <p>Built a multichain trading terminal and took it to live trading. My on-chain intelligence work feeds its bundle tools.</p>
+              <p>Built a multichain trading terminal and took it to live trading. My on-chain intelligence stack feeds its bundle and entity tools.</p>
             </div>
           </div>
         </div>
