@@ -1948,101 +1948,26 @@
           </div>
         </div>
 
-        <!-- KNTQ Dashboard + On-Chain Intelligence -->
-        <div class="card-half">
+        <!-- FEATURED: KNTQ Dashboard -->
+        <div class="card-full">
           <a href="kntq/" target="_blank" class="glass project-card project-card-link glass-green reveal" style="text-decoration:none;color:inherit;">
-            <div class="project-meta">
-              <span class="project-status status-prototype">In development</span>
-              <h3>KNTQ Dashboard <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
-              <div class="project-type">Token Buybacks, Burns and Supply</div>
-              <p class="project-desc">Tracks where KNTQ is bought back, what gets burned and what adds to supply, from on-chain data and public APIs. Flow charts by source, a ranking of contributors and a view of what is scheduled to reach the market.</p>
-              <div class="project-tech">
-                <span class="tag">Data</span><span class="tag">D3 charts</span><span class="tag">On-chain data</span><span class="tag">Python</span>
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-status status-prototype">In development</span>
+                <h3>KNTQ Dashboard <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
+                <div class="project-type">Token Buybacks, Burns and Supply</div>
+                <p class="project-desc">Tracks where KNTQ is bought back, what gets burned and what adds to supply, from on-chain data and public APIs.</p>
+                <p class="project-desc">Flow charts by source, a ranking of contributors and a view of what is scheduled to reach the market.</p>
+                <div class="project-tech">
+                  <span class="tag">Data</span><span class="tag">D3 charts</span><span class="tag">On-chain data</span><span class="tag">Python</span>
+                </div>
+              </div>
+              <div class="project-preview">
+                <img src="assets/kntq_dashboard.png" alt="KNTQ dashboard: buyback flows" style="width:100%;height:100%;object-fit:cover;object-position:left top;display:block;border-radius:14px;">
+                <div class="hover-overlay"><span>View Dashboard</span></div>
               </div>
             </div>
-            <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><img src="assets/kntq_dashboard.png" alt="KNTQ dashboard: buyback flows" style="width:100%;display:block;border-radius:14px;"></div>
           </a>
-        </div>
-        <div class="card-half">
-          <div class="glass project-card glass-purple reveal">
-            <div class="project-meta">
-              <span class="project-status status-deployed">Live</span>
-              <h3>On-Chain Intelligence</h3>
-              <div class="project-type">Fund Tracing and Wallet Attribution</div>
-              <p class="project-desc">Traces funds through exchanges, bridges and intents (deBridge, NEAR Intents, FixedFloat) and mixers, and groups coordinated wallets by funder and timing. Code fingerprints sorted 3,500 bot contracts into about 2,000 families. The output is a case report that separates proof from inference.</p>
-              <div class="project-tech">
-                <span class="tag">Tracing</span><span class="tag">Bridges &amp; intents</span><span class="tag">Wallet labels</span><span class="tag">Case reports</span>
-              </div>
-            </div>
-            <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
-      <div class="term-bar">
-        <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">case report &#8212; anonymized</span>
-      </div>
-      <span class="term-line t-white"><b>Deposit attribution</b></span>
-      <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line">  Deposit swept to hot wallet in <span class="t-yellow">~74 s</span></span>
-      <span class="term-line">  Hot-wallet txs scanned: <span class="t-cyan">1,353</span></span>
-      <span class="term-line">  Payout to fresh wallet, gap <span class="t-green">0.24%</span></span>
-      <span class="term-line t-green">&#10003; Unique match in window</span>
-      <span class="term-line t-dim">  Proof: handoff back to public wallet</span>
-      <span class="term-line t-dim">  Inference: deposit &#8596; payout link</span>
-      <span class="term-cursor"></span>
-    </div></div>
-          </div>
-        </div>
-
-        <!-- HALF ROW: Funding Radar + Cross-Chain Watcher (dic-2026) -->
-        <div class="card-half">
-          <a href="https://github.com/Kowalskk/funding-radar" target="_blank" class="glass project-card project-card-link glass-blue reveal" style="text-decoration:none;color:inherit;">
-            <div class="project-meta">
-              <span class="project-status status-deployed">Monitor live</span>
-              <h3>Funding Radar</h3>
-              <div class="project-type">Funding Monitor and Hedged Farming</div>
-              <p class="project-desc">Funding and order book cost across 12 perp exchanges, for hedged airdrop farming. The monitor runs 24/7 on my own server; the executor is in design. The research also rules out what doesn't work, like taker carry between two venues.</p>
-              <div class="project-tech">
-                <span class="tag">FastAPI</span><span class="tag">Postgres</span><span class="tag">12 exchanges</span><span class="tag">88 tests</span>
-              </div>
-            </div>
-            <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
-      <div class="term-bar">
-        <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">funding radar &#8212; monitor</span>
-      </div>
-      <span class="term-line t-green">&#10003; 12 exchanges collecting</span>
-      <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line">  Funding + book cost per venue</span>
-      <span class="term-line">  Hedge leg   <span class="t-cyan">Lighter</span></span>
-      <span class="term-line t-yellow">  Executor: in design</span>
-      <span class="term-cursor"></span>
-    </div></div>
-          </a>
-        </div>
-        <div class="card-half">
-          <div class="glass project-card glass-purple reveal">
-            <div class="project-meta">
-              <span class="project-status status-deployed">Live 24/7</span>
-              <h3>Cross-Chain Watcher</h3>
-              <div class="project-type">Price Gaps on Bridged Tokens</div>
-              <p class="project-desc">Flags when a bridged token trades in a pool on the destination chain far from its origin price. Reads bridges by their contract events (LayerZero, Hyperlane, Wormhole). On the first real case it fired 32 minutes before the reference wallet moved. Alerts only, no trading.</p>
-              <div class="project-tech">
-                <span class="tag">Python</span><span class="tag">Bridges</span><span class="tag">Multi-Chain</span><span class="tag">24/7</span>
-              </div>
-            </div>
-            <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
-      <div class="term-bar">
-        <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">cross-chain watcher &#8212; replay</span>
-      </div>
-      <span class="term-line t-white"><b>Bridged token · origin vs pool</b></span>
-      <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line">  Origin price   <span class="t-cyan">Hyperliquid spot</span></span>
-      <span class="term-line">  Child pool     <span class="t-cyan">Elysium</span></span>
-      <span class="term-line t-red">&#9888; Gap above threshold</span>
-      <span class="term-line t-green">&#10003; Alert 32 min before reference wallet</span>
-      <span class="term-cursor"></span>
-    </div></div>
-          </div>
         </div>
 
         <!-- SECOND FEATURED: ProphetLabs -->
@@ -2069,6 +1994,45 @@
         </div>
 
         <!-- QUARTER ROW -->
+        <div class="card-quarter">
+          <div class="glass project-card glass-purple reveal">
+            <div class="project-meta">
+              <span class="project-status status-deployed">Live</span>
+              <h3>On-Chain Intelligence</h3>
+              <div class="project-type">Fund Tracing and Wallet Attribution</div>
+              <p class="project-desc">Traces funds through exchanges, bridges, intents and mixers, groups coordinated wallets and writes case reports that separate proof from inference.</p>
+              <div class="project-tech">
+                <span class="tag">Tracing</span><span class="tag">Bridges &amp; intents</span><span class="tag">Case reports</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card-quarter">
+          <a href="https://github.com/Kowalskk/funding-radar" target="_blank" class="glass project-card project-card-link glass-blue reveal" style="text-decoration:none;color:inherit;">
+            <div class="project-meta">
+              <span class="project-status status-deployed">Monitor live</span>
+              <h3>Funding Radar</h3>
+              <div class="project-type">Funding Monitor and Hedged Farming</div>
+              <p class="project-desc">Funding and order book cost across 12 perp exchanges, for hedged airdrop farming. The executor is in design.</p>
+              <div class="project-tech">
+                <span class="tag">FastAPI</span><span class="tag">12 exchanges</span><span class="tag">Postgres</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="card-quarter">
+          <div class="glass project-card glass-purple reveal">
+            <div class="project-meta">
+              <span class="project-status status-deployed">Live 24/7</span>
+              <h3>Cross-Chain Watcher</h3>
+              <div class="project-type">Price Gaps on Bridged Tokens</div>
+              <p class="project-desc">Flags bridged tokens trading away from their origin price. On its first real case it fired 32 minutes before the reference wallet.</p>
+              <div class="project-tech">
+                <span class="tag">Python</span><span class="tag">Bridges</span><span class="tag">24/7</span>
+              </div>
+            </div>
+          </div>
+        </div>
         <div class="card-quarter">
           <div class="glass project-card reveal">
             <div class="project-meta">
