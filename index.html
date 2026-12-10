@@ -1888,6 +1888,26 @@
           </a>
         </div>
 
+        <!-- FEATURED: Markets Portfolio (dic-2026) -->
+        <div class="card-full">
+          <div class="glass project-card glass-blue reveal">
+            <div class="project-card-inner">
+              <div class="project-meta">
+                <span class="project-status status-prototype">In development</span>
+                <h3>Markets Portfolio</h3>
+                <div class="project-type">Live Portfolio and Positioning by Entity &#183; Hyperliquid</div>
+                <p class="project-desc">Group wallets into entities and follow each one as a single portfolio across HyperCore, HyperEVM and Elysium: perp positions, balances, performance, trades, open orders, closed positions and TWAPs, updated live. A global feed shows how every tracked entity is positioned per asset, with live trades, active TWAPs and the HYPE unstaking queue. Trader lists show who holds large perps in apps like pump.fun and FOMO, and an X panel puts each entity's posts, follows and deletions next to its trades. Behind it, a server-side data engine with one rate-limited queue for Hyperliquid, incremental chain reads and live fills over WebSocket.</p>
+                <div class="project-tech">
+                  <span class="tag">Product</span><span class="tag">Hyperliquid</span><span class="tag">HyperEVM</span><span class="tag">Node.js</span><span class="tag">WebSocket</span><span class="tag">X panel</span>
+                </div>
+              </div>
+              <div class="project-preview">
+                <img src="assets/markets_portfolio.jpg" alt="Markets Portfolio: one portfolio per entity" style="width:100%;height:100%;object-fit:cover;object-position:left top;display:block;border-radius:14px;">
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- KNTQ Dashboard + On-Chain Intelligence -->
         <div class="card-half">
           <a href="kntq/" target="_blank" class="glass project-card project-card-link glass-green reveal" style="text-decoration:none;color:inherit;">
@@ -1932,32 +1952,31 @@
           </div>
         </div>
 
-        <!-- HALF ROW: Entity Portfolio + Cross-Chain Watcher (dic-2026) -->
+        <!-- HALF ROW: Funding Radar + Cross-Chain Watcher (dic-2026) -->
         <div class="card-half">
-          <div class="glass project-card glass-green reveal">
+          <a href="https://github.com/Kowalskk/funding-radar" target="_blank" class="glass project-card project-card-link glass-blue reveal" style="text-decoration:none;color:inherit;">
             <div class="project-meta">
-              <span class="project-status status-prototype">Prototype</span>
-              <h3>Entity Portfolio</h3>
-              <div class="project-type">Unified Portfolio by Entity</div>
-              <p class="project-desc">Groups wallets by owner across HyperCore, HyperEVM and Elysium in one view: perp positions, balances by asset and network, performance, trades, open orders and TWAPs, with an X panel alongside. Built as a product concept, read-only.</p>
+              <span class="project-status status-deployed">Monitor live</span>
+              <h3>Funding Radar</h3>
+              <div class="project-type">Funding Monitor and Hedged Farming</div>
+              <p class="project-desc">Funding and order book cost across 12 perp exchanges, for hedged airdrop farming. The monitor runs 24/7 on my own server; the executor is in design. The research also rules out what doesn't work, like taker carry between two venues.</p>
               <div class="project-tech">
-                <span class="tag">Product</span><span class="tag">Hyperliquid</span><span class="tag">Node.js</span><span class="tag">WebSocket</span>
+                <span class="tag">FastAPI</span><span class="tag">Postgres</span><span class="tag">12 exchanges</span><span class="tag">88 tests</span>
               </div>
             </div>
             <div class="project-visual" style="margin-top:auto;padding:0;border-radius:14px;overflow:hidden;"><div class="term-window">
       <div class="term-bar">
         <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
-        <span class="term-title">entity portfolio &#8212; concept</span>
+        <span class="term-title">funding radar &#8212; monitor</span>
       </div>
-      <span class="term-line t-white"><b>Entity · 6 wallets · 3 networks</b></span>
+      <span class="term-line t-green">&#10003; 12 exchanges collecting</span>
       <span class="term-line t-dim">────────────────────────────────</span>
-      <span class="term-line">  Perp positions  <span class="t-cyan">HyperCore</span></span>
-      <span class="term-line">  Balances        <span class="t-cyan">HyperEVM · Elysium</span></span>
-      <span class="term-line">  Live feed       <span class="t-yellow">trades · orders · TWAPs</span></span>
-      <span class="term-line t-green">&#10003; One view per owner, not per wallet</span>
+      <span class="term-line">  Funding + book cost per venue</span>
+      <span class="term-line">  Hedge leg   <span class="t-cyan">Lighter</span></span>
+      <span class="term-line t-yellow">  Executor: in design</span>
       <span class="term-cursor"></span>
     </div></div>
-          </div>
+          </a>
         </div>
         <div class="card-half">
           <div class="glass project-card glass-purple reveal">
@@ -2058,19 +2077,6 @@
               <p class="project-desc">Stink Bid (extreme limit orders) + Volatility Spread (symmetric YES/NO). Backtesting, dashboard, real-time execution.</p>
               <div class="project-tech">
                 <span class="tag">Python</span><span class="tag">Backtesting</span><span class="tag">Next.js</span>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="card-quarter">
-          <a href="https://github.com/Kowalskk/funding-radar" target="_blank" class="glass project-card project-card-link glass-blue reveal" style="text-decoration:none;color:inherit;">
-            <div class="project-meta">
-              <span class="project-status status-deployed">Monitor live</span>
-              <h3>Funding Radar</h3>
-              <div class="project-type">Funding Monitor and Hedged Farming</div>
-              <p class="project-desc">Funding and order book cost across 12 perp exchanges, for hedged airdrop farming. The monitor runs 24/7; the executor is in design.</p>
-              <div class="project-tech">
-                <span class="tag">FastAPI</span><span class="tag">Hyperliquid</span><span class="tag">Redis</span>
               </div>
             </div>
           </a>
