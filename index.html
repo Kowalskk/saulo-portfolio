@@ -1752,7 +1752,20 @@
     .term-line:nth-child(13) { animation: fadeIn 0.1s 5.8s forwards; }
     @keyframes fadeIn { to { opacity: 1; } }
 
-  </style>
+  
+    /* ═══ Legibilidad de tarjetas (dic-2026) ═══ */
+    .project-card.glass { background: rgba(12, 12, 20, 0.62) !important; }
+    .project-card.glass-green { background: linear-gradient(135deg, rgba(86, 196, 154, 0.10), rgba(10, 10, 18, 0.64)) !important; }
+    .project-card.glass-blue { background: linear-gradient(135deg, rgba(100, 140, 255, 0.10), rgba(10, 10, 18, 0.64)) !important; }
+    .project-card.glass-purple { background: linear-gradient(135deg, rgba(160, 120, 255, 0.10), rgba(10, 10, 18, 0.64)) !important; }
+    .project-card.glass-amber { background: linear-gradient(135deg, rgba(220, 180, 80, 0.10), rgba(10, 10, 18, 0.64)) !important; }
+    .project-card.glass:hover { background-color: rgba(20, 20, 32, 0.7) !important; }
+    .project-desc { color: #e6e6f0; font-size: 15.5px; line-height: 1.7; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); }
+    .project-desc + .project-desc { margin-top: 10px; }
+    .project-type { color: #b8b8d0; }
+    .status-deployed { color: #7af5c0; background: rgba(86, 196, 154, 0.16); border-color: rgba(122, 245, 192, 0.35); }
+    .status-prototype { color: #f0c860; background: rgba(220, 180, 80, 0.16); border-color: rgba(240, 200, 96, 0.35); }
+</style>
 </head>
 
 <body>
@@ -1876,7 +1889,9 @@
                 <span class="project-status status-deployed">Live · Real trading</span>
                 <h3>Ktrade <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
                 <div class="project-type">Multichain Web Trading Terminal</div>
-                <p class="project-desc">Ktrade started as a tool to act on an edge built over time: seeing new chains, wallets and launches early. It grew out of separate tools developed over months, all sharing one hub for data and wallet labels. The terminal has market discovery, token pages with charts and trades, a portfolio and a live alert feed fed by watchers on websites, exchange listings, X accounts and contract changes. Custom tools include bundle detection with a wallet graph per token, an X tracker, a live wallet tracker and an entity view that groups wallets by owner. One web app covers many chains, with a chain selector and its own engine per chain: live trading on Elysium, new chains in testnet and pre-launch monitoring. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of venues. Guest demo on request.</p>
+                <p class="project-desc">Ktrade started as a tool to act on an edge built over time: seeing new chains, wallets and launches early. It grew out of separate tools developed over months, all sharing one hub for data and wallet labels.</p>
+                <p class="project-desc">The terminal has market discovery, token pages with charts and trades, a portfolio and a live alert feed fed by watchers on websites, exchange listings, X accounts and contract changes. Custom tools include bundle detection with a wallet graph per token, an X tracker, a live wallet tracker and an entity view that groups wallets by owner.</p>
+                <p class="project-desc">One web app covers many chains, with a chain selector and its own engine per chain: live trading on Elysium, new chains in testnet and pre-launch monitoring. Every order is simulated on-chain before it is sent, with spending caps, a kill switch and a closed list of venues. Guest demo on request.</p>
                 <div class="project-tech">
                   <span class="tag">Product</span><span class="tag">Trading flows</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Bundle graph</span><span class="tag">X tracker</span>
                 </div>
@@ -1897,7 +1912,8 @@
                 <span class="project-status status-deployed">Live</span>
                 <h3>OpenInterest <span style="font-size:14px;opacity:0.5;font-family:'Space Mono',monospace;">&#8599;</span></h3>
                 <div class="project-type">HIP-3 &amp; Perp DEX Aggregator &#183; Multi-Asset Class</div>
-                <p class="project-desc">Cross-protocol dashboard tracking 1,280+ markets on 9 perp DEXs across crypto, equities, commodities, forex, and indices. Aggregates open interest, funding rates, turnover (volume / OI), TWAPs, and whale flow across HIP-3 builders (Hyperliquid, tradeXYZ, Aster, Lighter, Pacifica, Felix, Paragon, and more) plus prediction markets. Built on Next.js 16 with Upstash Redis snapshot caching and a daily cron pipeline.</p>
+                <p class="project-desc">Cross-protocol dashboard tracking 1,280+ markets on 9 perp DEXs across crypto, equities, commodities, forex, and indices. Aggregates open interest, funding rates, turnover (volume / OI), TWAPs, and whale flow across HIP-3 builders (Hyperliquid, tradeXYZ, Aster, Lighter, Pacifica, Felix, Paragon, and more) plus prediction markets.</p>
+                <p class="project-desc">Built on Next.js 16 with Upstash Redis snapshot caching and a daily cron pipeline.</p>
                 <div class="project-tech">
                   <span class="tag">Next.js 16</span><span class="tag">TypeScript</span><span class="tag">HIP-3</span><span class="tag">Upstash Redis</span><span class="tag">Tailwind v4</span>
                 </div>
@@ -1918,7 +1934,9 @@
                 <span class="project-status status-prototype">In development</span>
                 <h3>Markets Portfolio</h3>
                 <div class="project-type">Live Portfolio and Positioning by Entity &#183; Hyperliquid</div>
-                <p class="project-desc">Group wallets into entities and follow each one as a single portfolio across HyperCore, HyperEVM and Elysium: perp positions, balances, performance, trades, open orders, closed positions and TWAPs, updated live. A global feed shows how every tracked entity is positioned per asset, with live trades, active TWAPs and the HYPE unstaking queue. Trader lists show who holds large perps in apps like pump.fun and FOMO, and an X panel puts each entity's posts, follows and deletions next to its trades. Behind it, a server-side data engine with one rate-limited queue for Hyperliquid, incremental chain reads and live fills over WebSocket.</p>
+                <p class="project-desc">Group wallets into entities and follow each one as a single portfolio across HyperCore, HyperEVM and Elysium: perp positions, balances, performance, trades, open orders, closed positions and TWAPs, updated live.</p>
+                <p class="project-desc">A global feed shows how every tracked entity is positioned per asset, with live trades, active TWAPs and the HYPE unstaking queue. Trader lists show who holds large perps in apps like pump.fun and FOMO, and an X panel puts each entity's posts, follows and deletions next to its trades.</p>
+                <p class="project-desc">Behind it, a server-side data engine with one rate-limited queue for Hyperliquid, incremental chain reads and live fills over WebSocket.</p>
                 <div class="project-tech">
                   <span class="tag">Product</span><span class="tag">Hyperliquid</span><span class="tag">HyperEVM</span><span class="tag">Node.js</span><span class="tag">WebSocket</span><span class="tag">X panel</span>
                 </div>
